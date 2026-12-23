@@ -11,7 +11,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Platform-Android%20%7C%20Android%20TV-3DDC84?logo=android&logoColor=white" alt="Android and Android TV">
-  <img src="https://img.shields.io/badge/Version-3.4.0-FFD21F" alt="Version 3.4.0">
+  <img src="https://img.shields.io/badge/Version-3.4.2-FFD21F" alt="Version 3.4.0">
   <img src="https://img.shields.io/badge/Android-8.0%2B-blue" alt="Android 8.0 and up">
   <img src="https://img.shields.io/badge/Built%20with-Kotlin%20%7C%20Jetpack%20Compose-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin and Jetpack Compose">
 </p>
