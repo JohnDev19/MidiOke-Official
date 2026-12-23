@@ -22,9 +22,9 @@
 
 MidiOke is a VideOke app for Android phones, tablets and Android TV. Pick a song by its number, sing, and get a score at the end. It works offline once the song library and media assets are downloaded.
 
-MidiOke App: [MidiOke](https://midioke-official.vercel.app/download/latest)
+MidiOke App: [MidiOke v3.4.2](https://github.com/JohnDev19/MidiOke-Official/releases/download/v3.4.2/MidiOke-v3.4.2.apk)
 
-MidiOke Remote App: [MidiOke Remote](https://midioke-official.vercel.app/remote)
+MidiOke Remote App: [MidiOke Remote v1.0.7](https://github.com/JohnDev19/MidiOke-Official/releases/download/remote-app-v1.0.7/MidiOkeRemote-v1.0.7.apk)
 
 ## Availability
 
